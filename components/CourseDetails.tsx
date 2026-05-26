@@ -8,7 +8,7 @@ interface CourseDetailsProps {
 }
 
 const CourseDetails = ({ courseData }: CourseDetailsProps) => {
-  const [activeTab, setActiveTab] = useState("description");
+  // const [activeTab, setActiveTab] = useState("description");
 
   return (
     <div>
@@ -35,15 +35,16 @@ const CourseDetails = ({ courseData }: CourseDetailsProps) => {
           {/* Tabs */}
           <div className="flex justify-center space-x-10 pb-6">
             <h4
-              onClick={() => setActiveTab("description")}
+              // onClick={() => setActiveTab("description")}
               className={`cursor-pointer text-lg font-semibold border-b-2 pb-1 ${
-                activeTab === "description"
-                  ? "border-red-500 text-black"
-                  : "border-transparent text-gray-600"
+                // activeTab === "description"
+                // ? "border-red-500 text-black"
+                // :
+                "border-transparent text-gray-600"
               }`}>
               Description
             </h4>
-            <h4
+            {/* <h4
               onClick={() => setActiveTab("syllabus")}
               className={`cursor-pointer text-lg font-semibold border-b-2 pb-1 ${
                 activeTab === "syllabus"
@@ -51,11 +52,11 @@ const CourseDetails = ({ courseData }: CourseDetailsProps) => {
                   : "border-transparent text-gray-600"
               }`}>
               Syllabus
-            </h4>
+            </h4> */}
           </div>
 
           {/* Info Section */}
-          <div className="flex flex-col lg:flex-row justify-between items-center px-5 pb-8 gap-6">
+          {/* <div className="flex flex-col lg:flex-row justify-between items-center px-5 pb-8 gap-6">
             <div>
               <h4 className="text-black font-semibold">Categories:</h4>
               {courseData.categories.map((cat: any, index: number) => (
@@ -81,26 +82,26 @@ const CourseDetails = ({ courseData }: CourseDetailsProps) => {
                 Apply Now
               </a>
             </div>
-          </div>
+          </div> */}
 
           <h4 className="py-3 text-xl font-bold">{courseData.title}</h4>
 
           {/* Tabs Content */}
-          {activeTab === "description" && (
-            <div className="pb-8">
-              <p className="mb-6">{courseData.description}</p>
-              <h4 className="py-2 font-semibold">Intake</h4>
-              <p>{courseData.intakes.join(", ")}</p>
-              <h4 className="py-2 font-semibold">Objectives</h4>
-              <ul className="list-disc list-inside">
-                {courseData.objectives.map((obj: string, index: number) => (
-                  <li key={index}>{obj}</li>
-                ))}
-              </ul>
-            </div>
-          )}
+          {/* {activeTab === "description" && ( */}
+          <div className="pb-8">
+            <p className="mb-6">{courseData.description}</p>
+            <h4 className="py-2 font-semibold">Intake</h4>
+            <p>{courseData.intakes.join(", ")}</p>
+            <h4 className="py-2 font-semibold">Objectives</h4>
+            <ul className="list-disc list-inside">
+              {courseData.objectives.map((obj: string, index: number) => (
+                <li key={index}>{obj}</li>
+              ))}
+            </ul>
+          </div>
+          {/* )} */}
 
-          {activeTab === "syllabus" && (
+          {/* {activeTab === "syllabus" && (
             <div className="pb-8">
               <Image
                 src={courseData.syllabusImage}
@@ -110,7 +111,7 @@ const CourseDetails = ({ courseData }: CourseDetailsProps) => {
                 className="w-full h-auto object-contain rounded"
               />
             </div>
-          )}
+          )} */}
         </div>
       </div>
     </div>

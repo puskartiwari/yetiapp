@@ -40,7 +40,7 @@ export default function MessageCeo() {
         {messages.map((msg) => (
           <div
             key={msg.id}
-            className="grid md:grid-cols-2 gap-10 items-start bg-white/70 rounded-2xl p-8 shadow-lg"
+            className="grid md:grid-cols-2 mt-10 gap-10 items-start bg-white/70 rounded-2xl p-8 shadow-lg"
             data-aos="fade-up"
             data-aos-delay="100">
             {/* Left: Message */}
