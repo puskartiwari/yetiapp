@@ -4,8 +4,15 @@
 // }
 
 // module.exports = nextConfig
-module.exports = {
-  images: {
-    unoptimized: true,
-  },
+// module.exports = {
+//   images: {
+//     unoptimized: true,
+//   },
+// };
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: "standalone",
 };
+
+module.exports = nextConfig;
